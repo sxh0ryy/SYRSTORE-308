@@ -1,0 +1,395 @@
+/* =====================================
+   SYR STORE - ESTILOS GENERALES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #E0FFC3,
+        #FFC3E5,
+        #F5EBD8
+    );
+    color: #65445B;
+}
+
+/* TITULOS */
+
+h1, h2, h3 {
+    color: #65445B;
+    text-align: center;
+}
+
+h1 {
+    padding: 25px;
+    font-size: 32px;
+}
+
+h2 {
+    margin: 15px;
+}
+
+/* =====================================
+   MENU DE HAMBURGUESA
+===================================== */
+
+#menu {
+    display: none;
+}
+
+.menu-icon {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 1001;
+    color: #65445B;
+    background: #FFC3E5;
+    padding: 5px 12px;
+    border-radius: 10px;
+}
+
+.menu-lateral {
+    position: fixed;
+    top: 0;
+    left: -70%;
+    width: 70%;
+    height: 100%;
+    background: #65445B;
+    padding: 70px 20px;
+    transition: 0.4s;
+    z-index: 1000;
+}
+
+.menu-lateral a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin: 8px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.menu-lateral a:hover {
+    background: #8A4D79;
+    color: #E0FFC3;
+}
+
+#menu:checked ~ .menu-lateral {
+    left: 0;
+}
+
+/* =====================================
+   PRODUCTOS
+===================================== */
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 25px;
+}
+
+.producto {
+    background: #F5EBD8;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    border: 2px solid #8A4D79;
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #8A4D79;
+}
+
+.producto img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.producto h3 {
+    margin: 10px;
+}
+
+.producto p {
+    margin: 10px;
+    font-weight: bold;
+}
+
+.producto button {
+    background: #8A4D79;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.producto button:hover {
+    background: #65445B;
+}
+
+/* =====================================
+   BOTONES GENERALES
+===================================== */
+
+button {
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* =====================================
+   CARRITO DE COMPRAS
+===================================== */
+
+.carrito {
+    background: #F5EBD8;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid #8A4D79;
+}
+
+.producto-carrito {
+    background: #E0FFC3;
+    border: 1px solid #8A4D79;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+}
+
+.producto-carrito h3 {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.producto-carrito p {
+    margin: 8px 0;
+}
+
+.controles-cantidad {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.controles-cantidad button,
+.producto-carrito button {
+    background: #8A4D79;
+    color: white;
+    border: none;
+    padding: 8px 13px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#total {
+    font-size: 24px;
+    font-weight: bold;
+    color: #65445B;
+}
+
+/* =====================================
+   METODOS DE PAGO
+===================================== */
+
+.pagos {
+    background: #FFC3E5;
+    padding: 20px;
+    margin: 25px;
+    border-radius: 15px;
+}
+
+.pagos label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+}
+
+.pagos select,
+.pagos input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #8A4D79;
+    border-radius: 10px;
+    background: white;
+    color: #65445B;
+}
+
+#pagoEfectivo {
+    display: none;
+    margin-top: 15px;
+}
+
+.pagos p {
+    margin-top: 12px;
+}
+
+/* =====================================
+   FINALIZAR COMPRA
+===================================== */
+
+#finalizarCompra,
+.boton-compra {
+    background: #65445B;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+/* =====================================
+   TICKET
+===================================== */
+
+#ticket {
+    display: none;
+    background: white;
+    color: black;
+    max-width: 400px;
+    margin: 25px auto;
+    padding: 25px;
+    border: 2px dashed #65445B;
+    border-radius: 10px;
+}
+
+.ticket {
+    text-align: center;
+    color: black;
+}
+
+.ticket h2 {
+    color: #65445B;
+    margin-bottom: 15px;
+}
+
+.ticket p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.ticket hr {
+    border: none;
+    border-top: 1px dashed #65445B;
+    margin: 15px 0;
+}
+
+/* =====================================
+   BOTON IMPRIMIR
+===================================== */
+
+.boton-imprimir {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    background: #8A4D79;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* =====================================
+   PIE DE PAGINA
+===================================== */
+
+footer {
+    background: #65445B;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* =====================================
+   RESPONSIVE - CELULARES
+===================================== */
+
+@media (max-width: 768px) {
+
+    .productos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .producto {
+        padding: 10px;
+    }
+
+    .producto img {
+        height: 120px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .carrito,
+    .pagos {
+        margin: 12px;
+        padding: 15px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .productos {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =====================================
+   IMPRESION DEL TICKET
+===================================== */
+
+@media print {
+
+    body * {
+        visibility: hidden;
+    }
+
+    #ticket,
+    #ticket * {
+        visibility: visible;
+    }
+
+    #ticket {
+        display: block !important;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        max-width: 100%;
+        border: none;
+        margin: 0;
+        padding: 15px;
+    }
+
+}
